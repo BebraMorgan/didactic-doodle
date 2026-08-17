@@ -1,0 +1,30 @@
+name: Totalcraft
+version: '${version}'
+
+main: ru.calvian.totalcraft.Totalcraft
+api-version: '1.21.4'
+load: POSTWORLD
+
+commands:
+  city:
+    description: Управление городами
+    usage: /<command> <create|delete|join|leave|info|list>
+    aliases: [город]
+    permission: totalcraft.city.use
+
+permissions:
+  totalcraft.city.use:
+    description: Разрешение на использование команд города
+    default: true
+  totalcraft.city.create:
+    description: Разрешение на создание города
+    default: true
+  totalcraft.city.delete:
+    description: Разрешение на удаление города
+    default: true
+  totalcraft.city.join:
+    description: Разрешение на вступление в город
+    default: true
+  totalcraft.city.leave:
+    description: Разрешение на выход из города
+    default: true
